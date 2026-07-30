@@ -1,0 +1,11 @@
+# Nested demo repository. It has its own Git history and remote.
+ai-code-review-workbench/
+
+# Scratch files used during practice.
+tmp/
+
+# OS/editor noise.
+.DS_Store
+.vscode/
+.idea/
+
