@@ -1,31 +1,31 @@
-# AI Product Frontend 12-Week Learning Portfolio
+# AI 产品前端 12 周学习与面试材料
 
-This repository stores the learning notes, interview cards, weekly reviews, and delivery materials for a 12-week AI product frontend preparation plan.
+这个仓库用于保存 **AI 产品型前端 12 周准备计划** 的学习文档、面试卡、Demo 设计笔记、周复盘和投递前材料。
 
-The runnable demo lives in a separate Git repository:
+可运行 Demo 在单独的 Git 仓库里：
 
 ```text
 A-todos/ai-code-review-workbench
 ```
 
-That demo repository is intentionally not tracked here, because it has its own Git history and can be pushed independently.
+它有自己的 Git 历史和远程仓库，因此本仓库不会追踪 `ai-code-review-workbench/` 目录。
 
-## What This Repository Contains
+## 仓库内容
 
 ```text
 A-todos/
-  ai-product-frontend-12-week-plan.md   # 12-week plan
-  career-capability-gap-plan.md         # capability gap analysis
-  learning-progress.md                  # week-by-week progress table
-  knowledge-points/                     # pure knowledge docs
-  interview-cards/                      # interview answer cards
-  demo-design-notes/                    # demo design docs and scripts
-  weekly-reviews/                       # weekly review records
+  ai-product-frontend-12-week-plan.md   # 12 周学习计划
+  career-capability-gap-plan.md         # 能力差距分析
+  learning-progress.md                  # 每周进度表
+  knowledge-points/                     # 纯知识点文档
+  interview-cards/                      # 面试卡与口述稿
+  demo-design-notes/                    # Demo 设计笔记与演示脚本
+  weekly-reviews/                       # 每周复盘记录
 ```
 
-## Recommended Reading Order
+## 推荐阅读顺序
 
-Start here:
+第一次打开仓库，建议按这个顺序看：
 
 1. `learning-progress.md`
 2. `knowledge-points/00-index.md`
@@ -33,15 +33,15 @@ Start here:
 4. `interview-cards/23-interview-card-pack-index.md`
 5. `weekly-reviews/week-12-review.md`
 
-## Key Final Materials
+## 最终材料入口
 
-### Demo Presentation
+### Demo 演示
 
 - `demo-design-notes/07-five-minute-demo-script.md`
 - `demo-design-notes/05-ai-code-review-workbench-system-design.md`
 - `interview-cards/21-ai-code-review-workbench-system-design.md`
 
-### Interview Card Pack
+### 面试卡包
 
 - `interview-cards/23-interview-card-pack-index.md`
 - `interview-cards/13-jd-screening-template.md`
@@ -49,72 +49,72 @@ Start here:
 - `interview-cards/24-english-self-introduction.md`
 - `interview-cards/25-english-qpilot-project-story.md`
 
-### Final Reviews
+### 最终复盘
 
 - `weekly-reviews/week-11-review.md`
 - `weekly-reviews/week-12-mock-interview-record.md`
 - `weekly-reviews/week-12-review.md`
 
-## How To Use Before an Interview
+## 面试前怎么用
 
-### 30-Minute Review
+### 30 分钟快速复习
 
-Use:
+先打开：
 
 ```text
 interview-cards/23-interview-card-pack-index.md
 ```
 
-Recommended order:
+推荐顺序：
 
-1. System design card.
-2. Project stories.
-3. State machine and stale response.
-4. SSE and streaming.
-5. LLM output safety.
-6. Production debugging.
+1. 系统设计卡。
+2. 项目故事。
+3. 状态机与 stale response。
+4. SSE 与流式输出。
+5. LLM 输出安全。
+6. 生产排查。
 
-### JD Screening
+### JD 筛选
 
-Use:
+使用：
 
 ```text
 interview-cards/13-jd-screening-template.md
 ```
 
-The goal is to decide:
+目标是判断：
 
-- whether to apply,
-- which story to lead with,
-- which interview cards to review,
-- and whether the JD is worth extra preparation.
+- 是否值得投递。
+- 面试主打 Demo、QPilot、guild_web 还是 guild_mp。
+- 需要复习哪些面试卡。
+- 这条 JD 是否值得额外补材料。
 
-### Demo Script
+### Demo 演示
 
-Use:
+使用：
 
 ```text
 demo-design-notes/07-five-minute-demo-script.md
 ```
 
-The script includes:
+里面包含：
 
-- 5-minute timeline,
-- screen actions,
-- speaking notes,
-- 3-minute compressed version,
-- 90-second elevator version,
-- common follow-up questions.
+- 5 分钟时间轴。
+- 屏幕操作提示。
+- 讲解词。
+- 3 分钟压缩版。
+- 90 秒电梯版。
+- 常见追问入口。
 
-## Runnable Demo
+## 可运行 Demo
 
-The actual demo is a separate repository:
+真实可运行 Demo 在：
 
 ```text
 A-todos/ai-code-review-workbench
 ```
 
-Inside that directory:
+进入该目录后运行：
 
 ```bash
 npm install
@@ -122,45 +122,45 @@ npm run dev -- --host 0.0.0.0 --port 5173
 npm run dev:server
 ```
 
-See:
+完整启动方式、SSE 验证、Cancel 验证和排查手册见：
 
 ```text
 A-todos/ai-code-review-workbench/README.md
 ```
 
-for full setup, SSE verification, cancel verification, and troubleshooting.
+## 当前状态
 
-## Current Status
+12 周计划已经完成。
 
-The 12-week plan is complete.
+当前状态：
 
-Current state:
+- 中文面试：达到最低可投递线。
+- 英文自我介绍和英文 QPilot：可用，但还需要练自然度。
+- 下一步：拿真实 JD，用 JD 筛选模板生成投递记录，并做压力追问。
 
-- Chinese interview readiness: minimum viable.
-- English intro and QPilot story: usable, still needs fluency practice.
-- Next action: use a real JD, fill in the JD screening template, and run pressure follow-up practice.
+## 推送到远程 Git 仓库
 
-## Push To A Remote Git Repository
+当前目录已经初始化为 Git 仓库。
 
-This directory is already initialized as a Git repository.
-
-Current branch:
+当前分支：
 
 ```bash
 main
 ```
 
-After creating an empty remote repository on GitHub or GitLab, run:
+创建 GitHub / GitLab 空仓库后，在 `A-todos/` 目录下执行：
 
 ```bash
 git remote add origin <remote-repo-url>
 git push -u origin main
 ```
 
-Check the current status:
+查看当前状态：
 
 ```bash
 git status --short --branch
 ```
 
-The runnable demo under `ai-code-review-workbench/` is a separate Git repository, so it is intentionally ignored by this repository.
+说明：
+
+`ai-code-review-workbench/` 是单独的 Demo Git 仓库，已在本仓库 `.gitignore` 中忽略。
