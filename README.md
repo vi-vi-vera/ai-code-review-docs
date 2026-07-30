@@ -140,3 +140,27 @@ Current state:
 - English intro and QPilot story: usable, still needs fluency practice.
 - Next action: use a real JD, fill in the JD screening template, and run pressure follow-up practice.
 
+## Push To A Remote Git Repository
+
+This directory is already initialized as a Git repository.
+
+Current branch:
+
+```bash
+main
+```
+
+After creating an empty remote repository on GitHub or GitLab, run:
+
+```bash
+git remote add origin <remote-repo-url>
+git push -u origin main
+```
+
+Check the current status:
+
+```bash
+git status --short --branch
+```
+
+The runnable demo under `ai-code-review-workbench/` is a separate Git repository, so it is intentionally ignored by this repository.
